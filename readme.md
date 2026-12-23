@@ -1,6 +1,8 @@
 
 # #️⃣ Day 003 - Hash Identifier
 
+<img width="959" height="452" alt="image" src="https://github.com/user-attachments/assets/1622855f-0ade-4a00-aeab-7280b77c7e22" />
+
 ## Description
 A browser-based cybersecurity utility that identifies
 possible hash algorithms using hexadecimal format and length.
