@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hash Identifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>🔍 Hash Identifier</h1>
+    <p>Identify possible hash algorithms from hexadecimal input.</p>
+
+    <label for="hashInput">Enter Hash</label>
+    <textarea
+      id="hashInput"
+      placeholder="Paste your hash here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="identifyBtn">Identify Hash</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+
+    <section class="result">
+      <h2>Analysis Result</h2>
+      <p id="status">Your results will appear here.</p>
+      <ul id="results"></ul>
+    </section>
+
+    <p class="note">
+      Note: Identification is based on format and length.
+      It cannot prove which algorithm generated a hash.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
